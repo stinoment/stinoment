@@ -2,18 +2,21 @@
 
 We are an IT agency. We build, fix and grow websites.
 
-## Our free WordPress plugin: Stinoment Growth Assistant
+## Our main product: Stinoment Growth Assistant
 
-A free WordPress check-up that finds problems on your site and fixes many of them in 1 click. Version 1.3.1 is out.
+Stinoment Growth Assistant checks any website, gives it a score from 0 to 100 and writes a simple guide for each problem. It is one product with three free versions. All three use the same checks and the same score.
 
-Get it on WordPress.org: https://wordpress.org/plugins/stinoment-growth-assistant/
+| Version | Best for | Get it |
+|---|---|---|
+| **Web version** (Website Analyzer) | A quick check of any site, with no install and no sign-up | https://stinoment.com/website-analyzer/ |
+| **WordPress plugin** | Daily checks and one-click fixes (with undo) on a WordPress site | https://wordpress.org/plugins/stinoment-growth-assistant/ |
+| **Android app** | Checking and watching any website from your phone | [Download the APK](https://github.com/stinoment/stinoment-growth-assistant-android/releases/latest) |
 
-Learn more: https://stinoment.com/growth-assistant/
+Learn more: https://stinoment.com/growth-assistant/ (plugin) · https://stinoment.com/stinoment-growth-assistant-app/ (app)
+
+How to install the plugin: in your WordPress dashboard, go to Plugins > Add New and search for "stinoment".
 
 Our website: https://stinoment.com
-
-How to install: in your WordPress dashboard, go to Plugins > Add New and search for "stinoment".
-
 
 ## UserSell: escrow for online deals
 
